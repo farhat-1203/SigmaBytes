@@ -1,0 +1,4 @@
+torch
+roboflow
+opencv-python
+ultralytics
