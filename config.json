@@ -1,0 +1,25 @@
+{
+  "video_path": "highway.mp4",
+  "model_path": "yolov8m.pt",
+  "output_video_path": "output_final.avi",
+  "log_file": "traffic_log.csv",
+  "summary_file": "traffic_summary.json",
+  "snapshot_dir": "overspeeding_snapshots",
+  "report_chart": "traffic_hourly_chart.png",
+
+  "confidence_threshold": 0.5,
+  "speed_limit_kmh": 60,
+
+  "perspective_transform": {
+    "source_points": [
+      [222, 459],
+      [1062, 459],
+      [2, 672],
+      [1278, 672]
+    ],
+    "real_world_width_m": 15,
+    "real_world_height_m": 40
+  },
+  
+  "counting_line_y": 550
+}
