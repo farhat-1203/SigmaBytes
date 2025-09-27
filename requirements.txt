@@ -1,4 +1,11 @@
+<<<<<<< HEAD
+numpy
+pandas
+ipykernel
+unsloth
+=======
 torch
 roboflow
 opencv-python
 ultralytics
+>>>>>>> 1b81969f40705b3ba9e6f1ccf53357ce494f1ca2

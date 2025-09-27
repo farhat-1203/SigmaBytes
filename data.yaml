@@ -1,0 +1,9 @@
+# data.yaml
+train: ./Datasets/train
+val:   ./Datasets/valid
+
+# number of classes
+nc: 2
+
+# class names in order
+names: ['fake', 'real']

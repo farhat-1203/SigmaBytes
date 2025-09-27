@@ -1,0 +1,7 @@
+Traffic Analysis Summary
+==============================
+Total Vehicles Detected: 1
+Overspeeding Vehicles: 0
+Vehicles Up: 0
+Vehicles Down: 1
+Peak Traffic Hour: 22:00 - 23:00 (1 vehicles)
