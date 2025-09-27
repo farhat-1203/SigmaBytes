@@ -1,12 +1,13 @@
 import cv2
 import numpy as np 
+import torch
 from ultralytics import YOLO
 import easyocr as ocr
 import re
 from collections import defaultdict, deque
 
 
-model = YOLO("best.pt")
+model = YOLO("results/best.pt")
 reader = ocr.Reader(['en'])
 #Regex : 2 letters + 2 numbers + 3 letters
 plate_pattern = re.compile(r'[A-Z]{2}[0-9]{2}[A-Z]{3}')
@@ -71,7 +72,7 @@ def get_stable_plate(box_id, new_text):
 
         
     
-video = ''
+video = 'test_videos/number_plate.mp4'
 output_video = 'output_license_plate.mp4'
 video_capture = cv2.VideoCapture(video)
 fourcc = cv2.VideoWriter_fourcc(*'mp4v')
@@ -79,7 +80,7 @@ out = cv2.VideoWriter(output_video, fourcc, 30.0, (640, 480))
 CONF_THRESH = 0.3
 
 
-import torch
+
 while video_capture.isOpened():
     ret,frame = video_capture.read()
     if not ret:

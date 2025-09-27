@@ -1,0 +1,19 @@
+License-Plate-Recognition-11
+
+# Environment
+.env
+# Local environment variables
+.env.local
+# Log files
+*.log
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+# VS Code settings
+.vscode/
+# MacOS files
+.DS_Store
+
